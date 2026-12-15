@@ -2,6 +2,14 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://sasaes.com/">
+<meta property="og:url" content="https://sasaes.com/">
+<meta property="og:image" content="https://sasaes.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sasae's Productions | Agencia de contenido y producción audiovisual en Bogotá</title>
 <meta name="description" content="Sasae's Productions es la agencia de contenido de Bogotá que convierte la visión de tu marca en redes sociales, producción audiovisual, pauta, branding y páginas web de calidad.">
@@ -10,10 +18,13 @@
 <meta property="og:title" content="Sasae's Productions | Contenido hecho con amor y con método">
 <meta property="og:description" content="Redes sociales, producción audiovisual, pauta, branding y web para marcas con visión de crecimiento. Bogotá, Colombia.">
 <meta property="og:locale" content="es_CO">
-<link rel="icon" type="image/svg+xml" href="assets/cami.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat+Brush&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat+Brush&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat+Brush&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,6 +33,8 @@
   "description": "Agencia de contenido: redes sociales, producción audiovisual, pauta publicitaria, branding, diseño gráfico y páginas web.",
   "email": "infosasaes@gmail.com",
   "telephone": "+573052405576",
+  "url": "https://sasaes.com/",
+  "image": "https://sasaes.com/assets/og.jpg",
   "areaServed": "CO",
   "address": { "@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO" },
   "serviceType": ["Redes sociales", "Producción audiovisual", "Pauta publicitaria", "Branding", "Diseño gráfico", "Desarrollo web"]
@@ -98,8 +111,7 @@ body.ready .hero h1 .ln:nth-child(3) span{transition-delay:.24s}
 .collage{position:relative;aspect-ratio:1/1.05;min-height:420px}
 .collage>*{position:absolute;will-change:transform}
 .c-wine{inset:6% 4% 22% 8%;background:var(--wine);border-radius:34px;display:grid;place-items:center;padding:8%;transform:rotate(-3deg);box-shadow:10px 12px 0 var(--ink)}
-.c-cami{right:-5%;bottom:-8%;width:56%;cursor:pointer}
-.c-blue{left:-3%;top:-3%;width:30%;aspect-ratio:3/4;background:var(--blue);border-radius:22px;transform:rotate(-5deg);border:2px solid var(--ink);display:grid;place-items:center;text-align:center;padding:14px;color:var(--navy)}
+.c-blue{left:-6%;top:-6%;width:27%;aspect-ratio:3/4;background:var(--blue);border-radius:22px;transform:rotate(-5deg);border:2px solid var(--ink);display:grid;place-items:center;text-align:center;padding:14px;color:var(--navy)}
 .c-blue b{font-family:var(--display);font-size:1.3rem;display:block;line-height:1}
 .c-blue .script{font-size:1.5rem;display:block;margin-top:8px}
 .c-lemon{left:0;bottom:6%;background:var(--lemon);padding:18px 20px;border-radius:6px;transform:rotate(-6deg);border:2px solid var(--ink);font-family:var(--display);font-weight:600;line-height:1.25;box-shadow:5px 6px 0 var(--ink)}
@@ -127,7 +139,6 @@ section{position:relative}
 .manifesto p .w{opacity:.28;transition:opacity .3s}
 .manifesto p .w.on{opacity:1}
 .manifesto .sig{font-size:2.2rem;color:var(--wine);margin-top:24px;transform:rotate(-3deg);display:inline-block}
-.manifesto .cami-m{position:absolute;right:var(--pad);bottom:-40px;width:clamp(120px,18vw,240px);transform:rotate(6deg)}
 
 /* servicios */
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:46px}
@@ -232,24 +243,12 @@ footer p{font-size:.9rem;opacity:.8}
 .chip.lemon{background:var(--lemon)}
 .chip .wm{font-family:var(--display);font-weight:800;font-size:1.9rem;letter-spacing:-.04em;color:var(--wine);white-space:nowrap}
 
-/* cami, la camarita */
-[data-cami] svg{width:100%;height:auto;overflow:visible;display:block}
-[data-cami]{cursor:pointer}
-.cami-body{animation:bob 3.4s ease-in-out infinite;transform-origin:130px 202px;transform-box:view-box}
-.cami-arm-r{animation:wave 1.6s ease-in-out infinite;transform-origin:228px 134px;transform-box:view-box}
-.cami-pupil{animation:blink 5s infinite;transform-origin:130px 130px;transform-box:view-box}
-[data-cami]:active .cami-body{animation:none;transform:scale(.94,1.05)}
 @keyframes bob{50%{transform:translateY(-8px) rotate(1.5deg)}}
 @keyframes wave{50%{transform:rotate(-14deg)}}
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
 #flash{position:fixed;inset:0;background:#fff;z-index:300;opacity:0;pointer-events:none}
 #flash.go{animation:flash .5s ease-out}
 @keyframes flash{0%{opacity:.95}100%{opacity:0}}
-.cami-say{display:flex;align-items:center;gap:6px;margin-top:34px}
-.cami-say [data-cami]{width:130px;flex:none}
-.cami-say .script{margin:0;color:var(--lemon);transform:rotate(-3deg);font-size:1.7rem;margin-bottom:60px}
-#pre [data-cami]{width:120px;margin:0 auto 22px}
-footer [data-cami]{width:62px}
 footer .brand{display:flex;align-items:center;gap:16px}
 
 /* reveal */
@@ -261,38 +260,73 @@ footer .brand{display:flex;align-items:center;gap:16px}
   .rv{opacity:1;transform:none}.hero h1 .ln span{transform:none}.manifesto p .w{opacity:1}
   html{scroll-behavior:auto}
 }
+
+/* collage 3D + Sony A7 V */
+.collage{isolation:isolate}
+.c-wine{z-index:1}.badge,.star{z-index:2}.c-blue{z-index:3}.c-lemon{z-index:4}.c-cam{z-index:5}
+.collage>*{backface-visibility:hidden}
+.c-cam{right:-4%;bottom:-9%;width:68%;aspect-ratio:400/320;cursor:pointer;transform-style:preserve-3d}
+.c-cam .rig,.c-cam .rig>*{position:absolute;transform-style:preserve-3d}
+.c-cam .rig{inset:0}
+.c-cam svg.ly{left:0;top:0;width:100%;height:100%;overflow:visible}
+.c-cam .disc{border-radius:50%;aspect-ratio:1}
+/* composición: la cámara al centro */
+.collage .c-wine{inset:auto;left:12%;top:1%;width:50%;aspect-ratio:16/9;height:auto;border-radius:22px;padding:6%}
+.collage .c-cam{left:3%;right:auto;top:27%;bottom:auto;width:92%}
+.collage .c-lemon{left:-3%;bottom:-3%;z-index:6}
+.collage .badge,.collage .star{right:2%;top:0}
+/* v2 */
+.clients{padding-top:60px}
+.work{padding-top:20px}
+.extra{padding:clamp(70px,9vw,120px) 0}
+#testimonios{background:var(--lemon)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.t-grid{grid-template-columns:1fr}}
+.t-card{border:2px dashed var(--ink);border-radius:24px;padding:26px;background:var(--paper);display:flex;flex-direction:column;gap:14px}
+.t-card .q{font-family:var(--display);font-weight:800;font-size:4rem;line-height:.6;color:var(--red);padding-top:14px}
+.t-card .blank{border:1px dashed #0004;border-radius:12px;padding:16px;min-height:56px;color:#0007;font-size:.95rem}
+#testimonios .blank{min-height:140px}
+.t-card .who{display:flex;gap:12px;align-items:center}
+.t-card .who i{width:46px;height:46px;border-radius:50%;border:1px dashed #0006}
+.t-card small{display:block;color:#0008}
+.t-card .ph{aspect-ratio:4/3;border-radius:14px;border:1px dashed #0004;display:grid;place-items:center;color:#0007}
+.t-card h3{font-size:1.6rem}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;padding:14px 20px;border-radius:99px;background:#25D366;color:var(--ink);border:2px solid var(--ink);box-shadow:4px 5px 0 var(--ink);font-family:var(--display);font-weight:600;text-decoration:none}
+@media(max-width:600px){.wa-float span{display:none}.wa-float{padding:14px}}
+/* muro de trabajo */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{padding:10px 20px;border-radius:99px;border:2px solid var(--ink);background:var(--paper);font-family:var(--display);font-weight:600;color:var(--ink);cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--cream)}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(170px,20vw,260px);grid-auto-flow:dense;gap:16px}
+.tile{position:relative;padding:0;border:2px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--navy);cursor:pointer;box-shadow:5px 6px 0 var(--ink);transition:transform .25s}
+.tile:hover,.tile:focus-visible{transform:translateY(-5px)}
+.tile.big{grid-column:span 2;grid-row:span 2}.tile.wide{grid-column:span 2}
+.wall.filtered .tile.wide{grid-column:span 1}
+.tile[hidden]{display:none}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img,.tile:hover video{transform:scale(1.05)}
+.tile .lbl{position:absolute;left:12px;top:12px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:3px 12px;font-family:var(--display);font-weight:600;font-size:.75rem}
+.tile .name{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;text-align:left;color:var(--paper);font-family:var(--display);font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.tile .ver{position:absolute;right:12px;top:12px;background:var(--red);color:var(--paper);border:2px solid var(--ink);border-radius:99px;padding:8px 16px;font-family:var(--display);font-weight:600;font-size:.85rem}
+@media(max-width:800px){.wall{grid-template-columns:repeat(2,1fr)}}
+#lb img{max-width:min(1100px,92vw);max-height:82vh;border-radius:20px;border:2px solid var(--cream)}
+#lb [hidden]{display:none}
+.t-card.ejcard{border-style:solid}.t-card .ej{align-self:flex-start;font:700 .7rem var(--display);letter-spacing:.12em;text-transform:uppercase;border:1px solid;border-radius:99px;padding:3px 10px}.t-card.ejcard .ph{font:800 1.4rem var(--display);color:#1A1A1A;border:0;text-align:center}
+@media(max-width:900px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero .wrap>*{min-width:0}}
 </style>
 </head>
 <body>
 
-<div id="pre" aria-hidden="true"><div class="box"><div data-cami></div><img src="assets/logo-white.png" alt=""><div class="bar"><i></i></div><p>Cargando</p></div></div>
 <div id="dot"></div>
-<template id="cami-tpl"><svg viewBox="-6 10 280 220" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Cami, la camarita de Sasae's"><ellipse class="cami-shadow" cx="130" cy="214" rx="70" ry="6" fill="#1A1A1A" opacity=".14"/>
-<g class="cami-body">
-<g class="cami-arm-r"><path d="M228 134c22 0 32-16 30-40" stroke="#5B1624" stroke-width="6"/><circle cx="258" cy="88" r="10" fill="#FBF6EA" stroke="#5B1624" stroke-width="3.5"/></g>
-<rect x="66" y="34" width="46" height="28" rx="10" fill="#5B1624"/>
-<circle cx="190" cy="44" r="9" fill="#E8422A"/>
-<rect x="30" y="52" width="200" height="150" rx="46" fill="#FBF6EA" stroke="#5B1624" stroke-width="3.5"/>
-<path d="M30 98V98c0-25 20-46 46-46h108c26 0 46 21 46 46v0z" fill="#5B1624" opacity="0"/>
-<path d="M44 82h172" stroke="#E8422A" stroke-width="5" stroke-linecap="round" opacity=".9"/>
-<circle cx="130" cy="130" r="46" fill="#5B1624"/>
-<circle cx="130" cy="130" r="35" fill="#243A5E"/>
-<circle cx="130" cy="130" r="23" fill="#A9BDD8"/>
-<g class="cami-pm"><g class="cami-pupil"><circle cx="130" cy="130" r="11" fill="#243A5E"/><circle cx="125" cy="125" r="3.6" fill="#FBF6EA"/></g></g>
-<path d="M104 104a36 36 0 0 1 22-12" stroke="#FBF6EA" stroke-width="4" opacity=".55"/>
-<circle cx="62" cy="170" r="10" fill="#E8422A" opacity=".28"/><circle cx="198" cy="170" r="10" fill="#E8422A" opacity=".28"/>
-<path d="M118 184q12 9 24 0" stroke="#5B1624" stroke-width="4"/>
-<path d="M50 28l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#F2E7C3" stroke="#5B1624" stroke-width="2"/>
-</g></svg></template>
 <div id="flash"></div>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Video"><button class="x" type="button" aria-label="Cerrar">×</button><video controls playsinline></video></div>
 
 
 <nav>
-  <a class="pill" href="#top" aria-label="Sasae's Productions, inicio"><img src="assets/logo-white.png" alt="Sasae's Productions"></a>
+  <a class="pill" href="#top" aria-label="Sasae's Productions, inicio"><img src="assets/logo-white.webp" alt="Sasae's Productions"></a>
   <div class="menu">
-    <a href="#servicios">Servicios</a>
     <a href="#trabajo">Trabajo</a>
+    <a href="#servicios">Servicios</a>
     <a href="#proceso">Proceso</a>
     <a class="cta" href="#contacto">Hablemos</a>
   </div>
@@ -314,11 +348,10 @@ footer .brand{display:flex;align-items:center;gap:16px}
       </div>
     </div>
     <div class="collage" aria-hidden="true">
-      <div class="c-wine" data-depth="14"><img src="assets/logo-white.png" alt=""></div>
-      <div class="c-blue" data-depth="-20"><img src="assets/work/cuisine.jpg" alt=""><span class="script">[001]</span></div>
+      <div class="c-wine" data-depth="14"><img src="assets/logo-white.webp" alt=""></div>
       <div class="c-lemon" data-depth="26">Reels · Eventos<br>Pauta · Branding<br>Web</div>
       <svg class="badge" viewBox="0 0 200 200" data-depth="-10"><defs><path id="circ" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#circ" textLength="470">AGENCIA DE CONTENIDO · BOGOTÁ · AMOR Y MÉTODO ·</textPath></text></svg>
-      <div class="c-cami" data-cami data-depth="18"></div>
+      <div class="c-cam" data-depth="0"><div class="rig" role="img" aria-label="Cámara Sony A7 V con lente 24-70 G Master"></div></div>
       <div class="star">✺</div>
     </div>
   </div>
@@ -333,13 +366,67 @@ footer .brand{display:flex;align-items:center;gap:16px}
   <span>Con amor y pasión <em>✺</em> Calidad que sorprende <em>✺</em> Entregas rápidas y ordenadas <em>✺</em> Hablemos <em>✺</em></span>
 </div></div>
 
+<section class="clients">
+  <div class="wrap"><h3 class="rv">Marcas que confían en nosotros</h3></div>
+  <div class="logos" aria-label="Smeg, Jura, Benito Juárez, Venus y La Cuisine">
+    <div class="ltrack">
+      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
+      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
+      <div class="chip wine"><img src="assets/brands/benito.webp" alt="Benito Juárez"></div>
+      <div class="chip"><img src="assets/brands/venus.webp" alt="Venus"></div>
+      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
+      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
+      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
+      <div class="chip wine"><img src="assets/brands/benito.webp" alt="Benito Juárez"></div>
+      <div class="chip"><img src="assets/brands/venus.webp" alt="Venus"></div>
+      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
+      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
+      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
+      <div class="chip wine"><img src="assets/brands/benito.webp" alt="Benito Juárez"></div>
+      <div class="chip"><img src="assets/brands/venus.webp" alt="Venus"></div>
+      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
+      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
+      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
+      <div class="chip wine"><img src="assets/brands/benito.webp" alt="Benito Juárez"></div>
+      <div class="chip"><img src="assets/brands/venus.webp" alt="Venus"></div>
+      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="trabajo">
+  <div class="wrap">
+    <div class="sec-head rv"><h2>Trabajo<br>reciente</h2><span class="script">dale clic y míralo grande ▶</span></div>
+  </div>
+  <div class="wrap">
+    <div class="filters"><button type="button" data-f="all" class=on>Todo</button><button type="button" data-f="venus">Venus</button><button type="button" data-f="jura">Jura</button><button type="button" data-f="cuisine">La Cuisine</button></div>
+    <div class="wall" id="wall">
+      <button type="button" class="tile big" data-brand="venus" data-full="assets/work/venus-resumen.mp4"><video src="assets/work/venus-loop.mp4" poster="assets/work/venus-poster.webp" muted loop playsinline preload="none" aria-label="Resumen en video de Venus"></video><span class="lbl">Producción</span><span class="ver">▶ Ver con sonido</span><span class="name">Producción · Venus</span></button>
+      <button type="button" class="tile " data-brand="jura" data-full="assets/work/jura-1.webp"><img src="assets/work/jura-1.webp" alt="Stand de Jura en la Feria del Café" loading="lazy"><span class="lbl">Feria del Café</span><span class="name">Stand de Jura</span></button>
+      <button type="button" class="tile " data-brand="venus" data-full="assets/work/venus-evento.webp"><img src="assets/work/venus-evento.webp" alt="Equipo de Venus en su stand" loading="lazy"><span class="lbl">Evento</span><span class="name">Evento · Venus</span></button>
+      <button type="button" class="tile wide" data-brand="cuisine" data-full="assets/work/cuisine.webp"><img src="assets/work/cuisine.webp" alt="Showroom de cocinas de La Cuisine" loading="lazy"><span class="lbl">Fotografía</span><span class="name">La Cuisine</span></button>
+      <button type="button" class="tile " data-brand="jura" data-full="assets/work/jura-2.webp"><img src="assets/work/jura-2.webp" alt="Stand de Jura en Corferias" loading="lazy"><span class="lbl">Feria del Café</span><span class="name">Jura · Corferias</span></button>
+      <button type="button" class="tile " data-brand="cuisine" data-full="assets/work/sep-1.webp"><img src="assets/work/sep-1.webp" alt="Equipo de La Cuisine en la Feria de Diseño" loading="lazy"><span class="lbl">Feria de Diseño</span><span class="name">La Cuisine</span></button>
+      <button type="button" class="tile " data-brand="jura" data-full="assets/work/jura-3.webp"><img src="assets/work/jura-3.webp" alt="Atención en el stand de Jura" loading="lazy"><span class="lbl">Feria del Café</span><span class="name">Jura en vivo</span></button>
+      <button type="button" class="tile " data-brand="jura" data-full="assets/work/jura-4.webp"><img src="assets/work/jura-4.webp" alt="Sobres de azúcar de Jura" loading="lazy"><span class="lbl">Feria del Café</span><span class="name">Detalles que suman</span></button>
+      <button type="button" class="tile " data-brand="jura" data-full="assets/work/jura-5.webp"><img src="assets/work/jura-5.webp" alt="Preparación de café en una Jura" loading="lazy"><span class="lbl">Feria del Café</span><span class="name">Café en acción</span></button>
+      <button type="button" class="tile " data-brand="cuisine" data-full="assets/work/sep-2.webp"><img src="assets/work/sep-2.webp" alt="Visitantes en la Feria de Diseño" loading="lazy"><span class="lbl">Feria de Diseño</span><span class="name">La Cuisine</span></button>
+      <button type="button" class="tile " data-brand="jura" data-full="assets/work/jura-6.webp"><img src="assets/work/jura-6.webp" alt="Café saliendo de una Jura" loading="lazy"><span class="lbl">Feria del Café</span><span class="name">El primer sorbo</span></button>
+      <button type="button" class="tile " data-brand="cuisine" data-full="assets/work/sep-3.webp"><img src="assets/work/sep-3.webp" alt="La Cuisine en la Feria de Diseño" loading="lazy"><span class="lbl">Feria de Diseño</span><span class="name">La Cuisine</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="extra cases" id="casos"><div class="wrap"><div class="sec-head rv"><h2>Casos</h2><span class="script">ejemplos, pronto los reales</span></div><div class="t-grid"><article class="t-card ejcard rv"><em class="ej">Ejemplo</em><div class="ph" style="background:#A9BDD8">Café de barrio</div><h3>Café de barrio</h3><p><b>Qué pidieron:</b> que más vecinos conocieran el lugar.</p><p><b>Qué hicimos:</b> un plan de reels y fotos del producto.</p><p><b>Resultado buscado:</b> una cuenta activa y con identidad propia.</p></article><article class="t-card ejcard rv"><em class="ej">Ejemplo</em><div class="ph" style="background:#F2E8B8">Marca de accesorios</div><h3>Marca de accesorios</h3><p><b>Qué pidieron:</b> ordenar la imagen antes de un lanzamiento.</p><p><b>Qué hicimos:</b> guía visual, sesión de fotos y piezas para pauta.</p><p><b>Resultado buscado:</b> un lanzamiento coherente en todos los canales.</p></article><article class="t-card ejcard rv"><em class="ej">Ejemplo</em><div class="ph" style="background:#F4B8A8">Evento de un día</div><h3>Evento de un día</h3><p><b>Qué pidieron:</b> cubrir la jornada de principio a fin.</p><p><b>Qué hicimos:</b> grabación, fotografía y resumen en video.</p><p><b>Resultado buscado:</b> material listo para publicar y reutilizar.</p></article></div></div></section>
+
+<section class="extra" id="testimonios"><div class="wrap"><div class="sec-head rv"><h2>Lo que dicen<br>de nosotros</h2><span class="script">ejemplos, pronto los reales</span></div><div class="t-grid"><article class="t-card ejcard rv"><em class="ej">Ejemplo</em><span class="q">“</span><p>Nos ayudaron a aterrizar ideas sueltas en un plan claro de contenido.</p><div class="who"><i></i><div><b>Nombre de ejemplo</b><small>Marca de muestra</small></div></div></article><article class="t-card ejcard rv"><em class="ej">Ejemplo</em><span class="q">“</span><p>El proceso fue ordenado y siempre supimos qué venía después.</p><div class="who"><i></i><div><b>Nombre de ejemplo</b><small>Negocio de muestra</small></div></div></article><article class="t-card ejcard rv"><em class="ej">Ejemplo</em><span class="q">“</span><p>Las piezas se sienten como nuestra marca y no como una plantilla.</p><div class="who"><i></i><div><b>Nombre de ejemplo</b><small>Proyecto de muestra</small></div></div></article></div></div></section>
+
 <section class="manifesto" id="nosotros">
   <div class="wrap">
     <span class="tag rv">[002] Quiénes somos</span>
     <p id="manifesto">No somos una agencia externa. Somos el equipo aliado que se pone en los zapatos de cada marca, cuida cada detalle y entrega rápido, ordenado y con una calidad que sorprende.</p>
     <span class="script sig rv">con amor, sasae's ♥</span>
   </div>
-  <div class="cami-m" data-cami></div>
 </section>
 
 <section class="services" id="servicios">
@@ -368,57 +455,9 @@ footer .brand{display:flex;align-items:center;gap:16px}
   </div>
 </section>
 
-<section class="work" id="trabajo">
-  <div class="wrap">
-    <div class="sec-head rv"><h2>Trabajo<br>reciente</h2><span class="script">desliza, mira y dale ▶</span></div>
-  </div>
-  <div class="car" id="car" aria-roledescription="carrusel" aria-label="Trabajo reciente">
-      <article class="slide"><div class="card"><div class="media"><video src="assets/work/venus-loop.mp4" poster="assets/work/venus-poster.jpg" muted loop playsinline preload="metadata"></video><button class="play" type="button" data-video="assets/work/venus-resumen.mp4">▶ Ver video</button><span class="lbl">Producción</span></div><div class="cap"><span>Producción · Venus</span><span class="n">01</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/venus-evento.jpg" alt="Equipo de Venus en su stand durante la Feria Moto Aventura" loading="lazy"><span class="lbl">Evento</span></div><div class="cap"><span>Evento · Venus</span><span class="n">02</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/jura-1.jpg" alt="Stand de Jura en la Feria del Café" loading="lazy"><span class="lbl">Feria del Café</span></div><div class="cap"><span>Stand de Jura</span><span class="n">03</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/jura-2.jpg" alt="Vista general del stand de Jura en Corferias" loading="lazy"><span class="lbl">Feria del Café</span></div><div class="cap"><span>Jura · Corferias</span><span class="n">04</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/cuisine.jpg" alt="Showroom de cocinas de La Cuisine" loading="lazy"><span class="lbl">Fotografía</span></div><div class="cap"><span>La Cuisine</span><span class="n">05</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/jura-3.jpg" alt="Atención en el stand de Jura" loading="lazy"><span class="lbl">Feria del Café</span></div><div class="cap"><span>Jura en vivo</span><span class="n">06</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/sep-1.jpg" alt="Equipo de La Cuisine en su stand de la Feria de Diseño" loading="lazy"><span class="lbl">Feria de Diseño</span></div><div class="cap"><span>La Cuisine</span><span class="n">07</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/jura-4.jpg" alt="Detalle de marca Jura en sobres de azúcar" loading="lazy"><span class="lbl">Feria del Café</span></div><div class="cap"><span>Detalles que suman</span><span class="n">08</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/jura-5.jpg" alt="Preparación de café en una cafetera Jura" loading="lazy"><span class="lbl">Feria del Café</span></div><div class="cap"><span>Café en acción</span><span class="n">09</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/sep-2.jpg" alt="Visitantes en la Feria de Diseño de La Cuisine" loading="lazy"><span class="lbl">Feria de Diseño</span></div><div class="cap"><span>La Cuisine</span><span class="n">10</span></div></div></article>
-      <article class="slide"><div class="card"><div class="media"><img src="assets/work/jura-6.jpg" alt="Café saliendo de una cafetera Jura" loading="lazy"><span class="lbl">Feria del Café</span></div><div class="cap"><span>El primer sorbo</span><span class="n">11</span></div></div></article>
-  </div>
-  <div class="car-ctrl wrap">
-    <button type="button" id="prev" aria-label="Anterior">←</button>
-    <div class="dots" id="dots"></div>
-    <button type="button" id="next" aria-label="Siguiente">→</button>
-  </div>
-</section>
 
-<section class="clients">
-  <div class="wrap"><h3 class="rv">Marcas que confían en nosotros</h3></div>
-  <div class="logos" aria-label="Smeg, Jura, Benito Juárez, Venus y La Cuisine">
-    <div class="ltrack">
-      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
-      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
-      <div class="chip wine"><img src="assets/brands/benito.png" alt="Benito Juárez"></div>
-      <div class="chip"><img src="assets/brands/venus.png" alt="Venus"></div>
-      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
-      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
-      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
-      <div class="chip wine"><img src="assets/brands/benito.png" alt="Benito Juárez"></div>
-      <div class="chip"><img src="assets/brands/venus.png" alt="Venus"></div>
-      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
-      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
-      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
-      <div class="chip wine"><img src="assets/brands/benito.png" alt="Benito Juárez"></div>
-      <div class="chip"><img src="assets/brands/venus.png" alt="Venus"></div>
-      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
-      <div class="chip"><img src="assets/brands/smeg.svg" alt="Smeg"></div>
-      <div class="chip"><img src="assets/brands/jura.svg" alt="Jura"></div>
-      <div class="chip wine"><img src="assets/brands/benito.png" alt="Benito Juárez"></div>
-      <div class="chip"><img src="assets/brands/venus.png" alt="Venus"></div>
-      <div class="chip lemon"><span class="wm">La Cuisine</span></div>
-    </div>
-  </div>
-</section>
+
+
 
 <section class="contact" id="contacto">
   <div class="wrap">
@@ -430,7 +469,6 @@ footer .brand{display:flex;align-items:center;gap:16px}
         <a href="https://wa.me/573052405576?text=Hola%20Sasae%27s%2C%20quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios." target="_blank" rel="noopener" data-big>WhatsApp · 305 240 5576 <span>→</span></a>
         <a href="mailto:infosasaes@gmail.com" data-big>infosasaes@gmail.com <span>→</span></a>
       </div>
-      <div class="cami-say rv"><div data-cami></div><span class="script">¡clic! escríbenos</span></div>
     </div>
     <form id="f" class="rv">
       <h3>Cuéntanos de tu marca</h3>
@@ -444,49 +482,26 @@ footer .brand{display:flex;align-items:center;gap:16px}
       </label>
       <label>Mensaje<textarea name="mensaje" placeholder="Cuéntanos qué quieres lograr"></textarea></label>
       <button class="btn" type="submit" data-big>Enviar por WhatsApp <span>→</span></button>
-      <small>Se abrirá WhatsApp con tu mensaje listo para enviar.</small>
+      <small>Se abrirá WhatsApp con tu mensaje listo para enviar. Al enviarlo aceptas la <a href="privacidad.html" style="text-decoration:underline">política de datos</a>.</small>
     </form>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div class="brand"><img src="assets/logo-white.png" alt="Sasae's Productions"><div data-cami></div></div>
+    <div class="brand"><img src="assets/logo-white.webp" alt="Sasae's Productions"></div>
     <p>© <span id="y"></span> Sasae's Productions · Bogotá, Colombia</p>
+    <p><a href="privacidad.html">Privacidad y datos</a> · <a href="terminos.html">Términos de uso</a></p>
   </div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/573052405576?text=Hola%20Sasae%27s%2C%20quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 8.5c0 4 2.500 6.500 6.500 6.500l1-1.500-2.300-1.100-.900 1c-1.300-.500-2.200-1.400-2.700-2.700l1-.900L10.500 7.500z"/></svg><span>WhatsApp</span></a>
 <script>
 (function(){
   var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
   document.getElementById('y').textContent = new Date().getFullYear();
 
-  // preloader
-  function ready(){ document.getElementById('pre').classList.add('done'); document.body.classList.add('ready'); }
-  var t = setTimeout(ready, 2200);
-  window.addEventListener('load', function(){ setTimeout(function(){ clearTimeout(t); ready(); }, 1500); });
-
-  // cami: inyectar, ojos que siguen el mouse y flash al hacer clic
-  var tpl = document.getElementById('cami-tpl').innerHTML;
-  var camis = document.querySelectorAll('[data-cami]');
-  camis.forEach(function(el){ el.innerHTML = tpl; });
-  var flash = document.getElementById('flash');
-  camis.forEach(function(el){
-    el.addEventListener('click', function(){
-      flash.classList.remove('go'); void flash.offsetWidth; flash.classList.add('go');
-    });
-  });
-  if(!reduce){
-    addEventListener('mousemove', function(e){
-      camis.forEach(function(el){
-        var r = el.getBoundingClientRect();
-        var dx = e.clientX - (r.left + r.width/2), dy = e.clientY - (r.top + r.height/2);
-        var d = Math.hypot(dx, dy) || 1, k = Math.min(10, d/20);
-        var pm = el.querySelector('.cami-pm');
-        if(pm) pm.style.transform = 'translate('+(dx/d*k)+'px,'+(dy/d*k)+'px)';
-      });
-    });
-  }
+  document.body.classList.add('ready');
 
   // reveal
   var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{threshold:.12});
@@ -515,62 +530,116 @@ footer .brand{display:flex;align-items:center;gap:16px}
       el.addEventListener('mouseenter', function(){ dot.classList.add('big'); });
       el.addEventListener('mouseleave', function(){ dot.classList.remove('big'); });
     });
-    var col = document.querySelector('.collage');
-    var parts = col.querySelectorAll('[data-depth]');
-    addEventListener('mousemove', function(e){
-      var x = (e.clientX/innerWidth - .5), y = (e.clientY/innerHeight - .5);
-      parts.forEach(function(p){ var d = +p.dataset.depth; p.style.translate = (x*d)+'px '+(y*d)+'px'; });
-    });
   }
 
-  // carrusel
-  var car = document.getElementById('car'), slides = Array.prototype.slice.call(car.querySelectorAll('.slide'));
-  var n = slides.length, cur = 0, timer = null, paused = false;
-  var dots = document.getElementById('dots');
-  slides.forEach(function(_, i){ var d = document.createElement('i'); d.addEventListener('click', function(){ go(i); }); dots.appendChild(d); });
-  function layout(){
-    var narrow = matchMedia('(max-width:800px)').matches, gap = narrow ? 64 : 60;
-    slides.forEach(function(el, i){
-      var d = i - cur; if(d > n/2) d -= n; if(d < -n/2) d += n;
-      var a = Math.abs(d);
-      el.style.transform = 'translateX(calc(-50% + '+(d*gap)+'%)) scale('+(1 - a*0.1)+') rotate('+(d*2.5)+'deg)';
-      el.style.zIndex = 100 - a*10;
-      el.style.opacity = a > 2 ? 0 : 1;
-      el.style.pointerEvents = a > 2 ? 'none' : 'auto';
-      el.style.filter = a === 0 ? 'none' : 'brightness('+(1 - a*0.1)+') saturate(.9)';
-      var v = el.querySelector('video');
-      if(v){ if(a === 0 && !reduce){ var pr = v.play(); if(pr && pr.catch) pr.catch(function(){}); } else { v.pause(); } }
-    });
-    dots.querySelectorAll('i').forEach(function(d,i){ d.classList.toggle('on', i === cur); });
-  }
-  function go(i){ cur = (i + n) % n; layout(); }
-  function start(){ stop(); if(reduce) return; timer = setInterval(function(){ if(!paused) go(cur+1); }, 3400); }
-  function stop(){ if(timer){ clearInterval(timer); timer = null; } }
-  document.getElementById('prev').addEventListener('click', function(){ go(cur-1); start(); });
-  document.getElementById('next').addEventListener('click', function(){ go(cur+1); start(); });
-  car.addEventListener('mouseenter', function(){ paused = true; });
-  car.addEventListener('mouseleave', function(){ paused = false; });
-  addEventListener('keydown', function(e){ var r = car.getBoundingClientRect(); if(r.top < innerHeight && r.bottom > 0){ if(e.key === 'ArrowRight') go(cur+1); if(e.key === 'ArrowLeft') go(cur-1); } });
-  var sx = 0, dx = 0, down = false, target = null;
-  car.addEventListener('pointerdown', function(e){ down = true; sx = e.clientX; dx = 0; target = e.target.closest('.slide'); paused = true; });
-  car.addEventListener('pointermove', function(e){ if(down) dx = e.clientX - sx; });
-  function up(){
-    if(!down) return; down = false; paused = false;
-    if(Math.abs(dx) > 50){ go(cur + (dx < 0 ? 1 : -1)); start(); }
-    else if(Math.abs(dx) < 6 && target){ var i = slides.indexOf(target); if(i > -1 && i !== cur){ go(i); start(); } }
-  }
-  car.addEventListener('pointerup', up); car.addEventListener('pointercancel', up);
-  new IntersectionObserver(function(es){ paused = !es[0].isIntersecting; },{threshold:.2}).observe(car);
-  layout(); start();
-  addEventListener('resize', layout);
+  // cámara Sony A7 V + FE 24-70 GM II, armada por capas en 3D
+  var camBox = document.querySelector('.c-cam'), rig = camBox.querySelector('.rig'), depths = [];
+  (function(){
+    var NS = 'viewBox="0 0 400 320" class="ly"';
+    var SIL = 'M44 92 Q44 76 62 74 L66 62 Q68 56 76 56 L112 56 Q120 56 122 64 L124 74 L170 74 L188 40 Q191 34 199 34 L245 34 Q253 34 256 40 L274 74 L356 74 Q374 76 374 94 L374 252 Q374 270 356 270 L62 270 Q36 270 34 244 L32 150 Q32 112 44 92 Z';
+    function add(html, z){ var t = document.createElement('div'); t.innerHTML = html; var el = t.firstElementChild; rig.appendChild(el); depths.push([el, z]); }
+    for(var z=-56; z<0; z+=4) add('<svg '+NS+'><path d="'+SIL+'" fill="'+(z<-50?'#3a1019':'#141214')+'" stroke="'+(z<-50?'#FBF6EA':'#2c282c')+'" stroke-width="'+(z<-50?7:3)+'"/></svg>', z);
+    add('<svg '+NS+'><path d="'+SIL+'" fill="#2A272B" stroke="#FBF6EA" stroke-width="3.5" stroke-linejoin="round"/>'
+      +'<path d="M36 150 Q36 108 56 94 L104 94 Q114 96 112 120 L108 250 Q106 266 90 266 L62 266 Q40 266 38 244 Z" fill="#1A181B"/>'
+      +'<path d="M54 122 q-6 60 4 122 M70 112 q-4 66 3 140 M86 112 q-2 66 1 140" stroke="#343035" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round" fill="none"/>'
+      +'<rect x="78" y="46" width="32" height="11" rx="5" fill="#8d8890"/><circle cx="94" cy="88" r="6" fill="#E8422A"/>'
+      +'<rect x="290" y="62" width="50" height="13" rx="4" fill="#171517" stroke="#FBF6EA" stroke-width="2"/><path d="M298 64v9M306 64v9M314 64v9M322 64v9M330 64v9" stroke="#6d6870" stroke-width="2"/>'
+      +'<text x="222" y="62" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="19" letter-spacing="2" fill="#FBF6EA">SONY</text>'
+      +'<text x="350" y="112" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="34" fill="#FBF6EA">\u03b1</text>'
+      +'<text x="360" y="252" text-anchor="end" font-family="sans-serif" font-weight="800" font-size="19" fill="#FBF6EA">7V</text>'
+      +'<circle cx="338" cy="176" r="10" fill="#171517" stroke="#8d8890" stroke-width="3"/></svg>', 0);
+    function disc(r, z, bg){ add('<div class="disc" style="left:'+((222-r)/4)+'%;top:'+((172-r)/3.2)+'%;width:'+(r/2)+'%;background:'+bg+'"></div>', z); }
+    for(z=1; z<=150; z+=3){
+      var r, c;
+      if(z<8){ r=92; c='#b9b4ba'; }
+      else if(z<14){ r=88; c='#E8842A'; }
+      else if(z<38){ r=80; c='#1d1a1e'; }
+      else if(z<82){ r=90; c=(z%2?'#2f2b31':'#121013'); }
+      else if(z<100){ r=81; c='#232025'; }
+      else if(z<128){ r=86; c=(z%2?'#2f2b31':'#121013'); }
+      else { r=93; c='#19171a'; }
+      disc(r, z, 'linear-gradient(145deg,#55505a 0%,'+c+' 30%,'+c+' 70%,#0b0a0c 100%)');
+    }
+    add('<svg '+NS+'><circle cx="222" cy="172" r="81.5" fill="none" stroke="#19171a" stroke-width="23"/><circle cx="222" cy="172" r="93" fill="none" stroke="#FBF6EA" stroke-width="3"/>'
+      +'<circle cx="222" cy="172" r="68" fill="none" stroke="#4a464e" stroke-width="3"/>'
+      +'<defs><path id="lt" d="M222 172 m-81 0 a81 81 0 1 1 162 0 a81 81 0 1 1 -162 0"/></defs>'
+      +'<text font-family="sans-serif" font-weight="700" font-size="11.5" letter-spacing="1.6" fill="#FBF6EA"><textPath href="#lt" textLength="500">SONY  \u00b7  FE 2.8/24-70 GM II  \u00b7  G MASTER  \u00b7  \u00d8 82  \u00b7</textPath></text></svg>', 153);
+    add('<svg '+NS+'><circle cx="222" cy="172" r="57" fill="#243A5E"/><circle cx="222" cy="172" r="40" fill="#162540" stroke="#7A1F30" stroke-width="4"/></svg>', 151.5);
+    add('<svg '+NS+'><circle cx="222" cy="172" r="23" fill="#0c1424" stroke="#A9BDD8" stroke-width="3" opacity=".95"/></svg>', 152);
+    add('<svg '+NS+'><path d="M180 152 A46 46 0 0 1 214 128" stroke="#A9BDD8" stroke-width="9" stroke-linecap="round" fill="none" opacity=".85"/><circle cx="246" cy="197" r="6" fill="#FBF6EA" opacity=".8"/></svg>', 158);
+    add('<svg '+NS+'><rect x="288" y="228" width="30" height="30" rx="5" fill="#E8622A" stroke="#FBF6EA" stroke-width="2.5"/><text x="303" y="249" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="16" fill="#fff">GM</text></svg>', 162);
+  })();
+  function sizeCam(){ var u = camBox.offsetWidth/400; depths.forEach(function(d){ d[0].style.transform = 'translateZ('+(d[1]*u)+'px)'; }); }
+  sizeCam(); addEventListener('resize', sizeCam);
+  camBox.addEventListener('click', function(){ var f = document.getElementById('flash'); f.classList.remove('go'); void f.offsetWidth; f.classList.add('go'); });
 
-  // visor de video
-  var lb = document.getElementById('lb'), lbv = lb.querySelector('video');
+  // collage en 3D: flota solo y sigue el mouse
+  var col = document.querySelector('.collage');
+  //          selector, z, giro base, fuerza, sombra
+  var items = [['.c-wine',0,-3,1,12],['.c-lemon',95,-6,1.7,6],['.c-cam',60,0,1,0]]
+    .map(function(i){ return {el:col.querySelector(i[0]), z:i[1], rz:i[2], k:i[3], sh:i[4]}; });
+  // el mouse encima empuja cada pieza; al salir sigue con su inercia y se asienta sola
+  items.forEach(function(it){
+    var cam = it.el === camBox, maxY = cam ? 60 : 40, maxX = cam ? 36 : 28;
+    var baseY = cam ? -16 : 0, baseX = cam ? -8 : 0, lx = null, ly = null;
+    var ry = baseY, rx = baseX, vy = 0, vx = 0, spin = 0, vs = 0, lift = 0, liftT = 0, last = 0, running = false;
+    var K = cam ? 5 : 7, C = cam ? .9 : 1.1; // resorte y roce del aire
+    function paint(){
+      it.el.style.transform = 'perspective(1100px) translateZ('+(it.z + lift*45)+'px) rotateX('+rx+'deg) rotateY('+ry+'deg) rotate('+(it.rz + spin)+'deg)';
+      if(it.sh) it.el.style.boxShadow = (it.sh - ry*.5)+'px '+(it.sh + rx*.5)+'px 0 var(--ink)';
+    }
+    function step(t){
+      var dt = last ? Math.min(.033, Math.max(0, (t-last)/1000)) : .016; last = t;
+      vy += (-K*(ry-baseY) - C*vy)*dt; ry += vy*dt;
+      vx += (-K*(rx-baseX) - C*vx)*dt; rx += vx*dt;
+      if(Math.abs(ry-baseY) > maxY){ ry = baseY + (ry>baseY ? maxY : -maxY); vy *= -.4; }
+      if(Math.abs(rx-baseX) > maxX){ rx = baseX + (rx>baseX ? maxX : -maxX); vx *= -.4; }
+      vs *= Math.exp(-.8*dt); spin += vs*dt; lift += (liftT-lift)*Math.min(1, dt*10);
+      running = Math.abs(vy)+Math.abs(vx)+Math.abs(vs) > .6 || Math.abs(ry-baseY)+Math.abs(rx-baseX) > .15 || Math.abs(liftT-lift) > .005;
+      if(!running){ ry = baseY; rx = baseX; vy = vx = vs = 0; last = 0; }
+      paint();
+      if(running) requestAnimationFrame(step);
+    }
+    function go(){ if(!running){ running = true; requestAnimationFrame(step); } }
+    it.el.addEventListener('pointerenter', function(e){ lx = e.clientX; ly = e.clientY; if(cam) liftT = 1; go(); });
+    it.el.addEventListener('pointermove', function(e){
+      if(lx !== null){
+        var dx = e.clientX - lx, dy = e.clientY - ly;
+        vy = Math.max(-260, Math.min(260, vy + dx*1.3)); vx = Math.max(-200, Math.min(200, vx - dy*1.1));
+        if(it.el.classList.contains('badge')) vs = Math.max(-500, Math.min(500, vs + (dx+dy)*2.5));
+      }
+      lx = e.clientX; ly = e.clientY; go();
+    });
+    it.el.addEventListener('pointerleave', function(){ lx = null; liftT = 0; go(); });
+    paint();
+  });
+
+  // muro: los previews arrancan solos al verse
+  var wall = document.getElementById('wall'), tiles = Array.prototype.slice.call(wall.querySelectorAll('.tile'));
+  var vio = new IntersectionObserver(function(es){ es.forEach(function(e){
+    if(e.isIntersecting && !reduce){ var pr = e.target.play(); if(pr && pr.catch) pr.catch(function(){}); } else e.target.pause();
+  }); }, {threshold:.25});
+  wall.querySelectorAll('video').forEach(function(v){ v.muted = true; vio.observe(v); });
+  document.querySelectorAll('.filters button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.dataset.f;
+      document.querySelectorAll('.filters button').forEach(function(o){ o.classList.toggle('on', o === b); });
+      wall.classList.toggle('filtered', f !== 'all');
+      tiles.forEach(function(t){ t.hidden = f !== 'all' && t.dataset.brand !== f; });
+    });
+  });
+
+  // visor: al dar clic se ve completo
+  var lb = document.getElementById('lb'), lbv = lb.querySelector('video'), lbi = document.createElement('img');
+  lb.appendChild(lbi); lbi.hidden = true;
   function closeLb(){ lb.classList.remove('open'); lbv.pause(); lbv.removeAttribute('src'); lbv.load(); }
-  document.querySelectorAll('[data-video]').forEach(function(b){
-    if(!b.classList.contains('play')) return;
-    b.addEventListener('pointerdown', function(e){ e.stopPropagation(); });
-    b.addEventListener('click', function(){ lbv.src = b.dataset.video; lb.classList.add('open'); lbv.play(); });
+  tiles.forEach(function(t){
+    t.addEventListener('click', function(){
+      var src = t.dataset.full, isVideo = /\.mp4$/.test(src);
+      lbv.hidden = !isVideo; lbi.hidden = isVideo;
+      lb.classList.add('open');
+      if(isVideo){ lbv.src = src; lbv.play(); } else { lbi.src = src; lbi.alt = t.querySelector('img').alt; }
+    });
   });
   lb.querySelector('.x').addEventListener('click', closeLb);
   lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
