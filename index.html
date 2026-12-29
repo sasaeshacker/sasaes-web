@@ -158,7 +158,7 @@ section{position:relative}
 .manifesto{padding:clamp(100px,14vw,200px) 0;background:var(--blue);color:var(--navy);margin-top:-30px;border-radius:48px;position:relative;z-index:1}
 .manifesto .tag{display:inline-block;background:var(--lemon);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:6px 16px;margin-bottom:28px}
 .manifesto p{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,4.6vw,4.2rem);line-height:1.04;letter-spacing:-.03em;max-width:21em}
-.manifesto p .w{opacity:.28;transition:opacity .3s}
+.manifesto p .w{opacity:.55;transition:opacity .3s}
 .manifesto p .w.on{opacity:1}
 .manifesto .sig{font-size:2.2rem;color:var(--wine);margin-top:24px;transform:rotate(-3deg);display:inline-block}
 
@@ -372,6 +372,19 @@ html,body{overflow-x:clip}
   .sec-head{gap:12px;margin-bottom:32px}
   .sec-head .script{font-size:1.3rem}
 }
+/* Lo que hacemos: mismo efecto de scroll que Cómo trabajamos */
+.services .grid{grid-template-columns:1fr;gap:18px}
+.services .card{min-height:max(250px,34vh);opacity:.32;transform:scale(.95);transition:opacity .4s,transform .4s cubic-bezier(.3,1.5,.5,1),box-shadow .3s}
+.services .card.on{opacity:1;transform:none;box-shadow:8px 10px 0 var(--ink)}
+@media(min-width:901px){
+  .services>.wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+  .services .sec-head{position:sticky;top:130px;flex-direction:column;align-items:flex-start;margin:0}
+}
+@media(prefers-reduced-motion:reduce){.services .card{opacity:1;transform:none}}
+.services .card{min-height:0;flex-direction:row;justify-content:flex-start;align-items:center;gap:26px;padding:30px 32px}
+.services .card .ic{width:68px;height:68px;flex:none}
+.services .card h3{margin:0 0 8px;font-size:clamp(1.45rem,2.2vw,2rem)}
+@media(max-width:620px){.services .card{gap:16px;padding:22px 20px}.services .card .ic{width:46px;height:46px}}
 @media(max-width:900px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero .wrap>*{min-width:0}}
 </style>
 </head>
@@ -485,12 +498,12 @@ html,body{overflow-x:clip}
   <div class="wrap">
     <div class="sec-head rv"><h2>Lo que<br>hacemos</h2><span class="script">seis cosas, una sola cabeza →</span></div>
     <div class="grid">
-      <article class="card c1 rv"><div class="n"><span></span><span>✺</span></div><div><h3>Redes sociales</h3><p>Estrategia, contenido y comunidad. Una narrativa que posiciona tu marca, no un calendario por llenar.</p></div></article>
-      <article class="card c2 rv"><div class="n"><span></span><span>✺</span></div><div><h3>Producción audiovisual</h3><p>Reels, eventos y campañas. Del guion al color, con un estándar visual superior.</p></div></article>
-      <article class="card c3 rv"><div class="n"><span></span><span>✺</span></div><div><h3>Pauta publicitaria</h3><p>Meta Ads y Google Ads con datos en cada paso, para que cada peso invertido trabaje.</p></div></article>
-      <article class="card c4 rv"><div class="n"><span></span><span>✺</span></div><div><h3>Branding</h3><p>El universo de tu marca: identidad, tono de voz y un lenguaje visual que dura.</p></div></article>
-      <article class="card c5 rv"><div class="n"><span></span><span>✺</span></div><div><h3>Diseño gráfico</h3><p>Piezas con intención. Cada diseño dice algo y trabaja para un objetivo.</p></div></article>
-      <article class="card c6 rv"><div class="n"><span></span><span>✺</span></div><div><h3>Páginas y apps web</h3><p>Sitios y aplicaciones que atraen, convierten y te ahorran trabajo, no un folleto en internet.</p></div></article>
+      <article class="card c1 rv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h34v24H23l-10 8v-8H7z"/><path d="M24 27s-8-4.500-8-9.500c0-4.500 6-5.500 8-1.500 2-4 8-3 8 1.500 0 5-8 9.500-8 9.500z"/></svg><div><h3>Redes sociales</h3><p>Estrategia, contenido y comunidad. Una narrativa que posiciona tu marca, no un calendario por llenar.</p></div></article>
+      <article class="card c2 rv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 20h32v20H8z"/><path d="M8 20 7 12l31-6 1.500 8z"/><path d="m14 11 4 8M24 9l4 8"/><path d="m21 26 8 4-8 4z"/></svg><div><h3>Producción audiovisual</h3><p>Reels, eventos y campañas. Del guion al color, con un estándar visual superior.</p></div></article>
+      <article class="card c3 rv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 19v10h7l19 9V10l-19 9z"/><path d="m14 29 3 11h6l-3-9"/><path d="M40 18c3 3 3 9 0 12"/></svg><div><h3>Pauta publicitaria</h3><p>Meta Ads y Google Ads con datos en cada paso, para que cada peso invertido trabaje.</p></div></article>
+      <article class="card c4 rv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 6c2 11 5 14 16 16-11 2-14 5-16 16-2-11-5-14-16-16 11-2 14-5 16-16z"/><path d="M38 32v10M33 37h10"/></svg><div><h3>Branding</h3><p>El universo de tu marca: identidad, tono de voz y un lenguaje visual que dura.</p></div></article>
+      <article class="card c5 rv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5 37 27l-7 11H18l-7-11z"/><path d="M24 7v17"/><circle cx="24" cy="27" r="3"/><path d="M17 43h14"/></svg><div><h3>Diseño gráfico</h3><p>Piezas con intención. Cada diseño dice algo y trabaja para un objetivo.</p></div></article>
+      <article class="card c6 rv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="4"/><path d="M5 17h38M11 13h.1M16 13h.1"/><path d="m24 23 12 5-5 2-2 5z"/></svg><div><h3>Páginas y apps web</h3><p>Sitios y aplicaciones que atraen, convierten y te ahorran trabajo, no un folleto en internet.</p></div></article>
     </div>
   </div>
 </section>
@@ -604,7 +617,7 @@ html,body{overflow-x:clip}
 
   // paso activo en "Cómo trabajamos"
   var sio = new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('on', e.isIntersecting); }); }, {rootMargin:'-42% 0px -42% 0px'});
-  document.querySelectorAll('.process .step').forEach(function(el){ el.classList.remove('rv'); sio.observe(el); });
+  document.querySelectorAll('.process .step, .services .card').forEach(function(el){ el.classList.remove('rv'); sio.observe(el); });
 
   // cursor y parallax del collage
   var dot = document.getElementById('dot');
