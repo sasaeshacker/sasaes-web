@@ -297,7 +297,13 @@ footer .brand{display:flex;align-items:center;gap:16px}
 .t-card .ph{aspect-ratio:4/3;border-radius:14px;border:1px dashed #0004;display:grid;place-items:center;color:#0007}
 .t-card h3{font-size:1.6rem}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;padding:14px 20px;border-radius:99px;background:#25D366;color:var(--ink);border:2px solid var(--ink);box-shadow:4px 5px 0 var(--ink);font-family:var(--display);font-weight:600;text-decoration:none}
-@media(max-width:600px){.wa-float span{display:none}.wa-float{padding:14px}}
+.wa-float{opacity:0;visibility:hidden;translate:0 24px;transition:opacity .35s,translate .35s,visibility .35s}
+.wa-float.show{opacity:1;visibility:visible;translate:none;animation:latido 6s 2s infinite}
+@keyframes latido{0%,86%,100%{scale:1}90%{scale:1.08}94%{scale:.98}97%{scale:1.04}}
+.wa-float em{position:absolute;right:6px;bottom:calc(100% + 12px);white-space:nowrap;background:var(--paper);border:2px solid var(--ink);border-radius:16px 16px 4px 16px;padding:8px 14px;font-style:normal;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s}
+.wa-float.hola em{opacity:1}
+@media(max-width:600px){.wa-float{padding:12px 16px;font-size:.92rem}.wa-float svg{width:24px;height:24px}}
+@media(prefers-reduced-motion:reduce){.wa-float{transition:none}.wa-float.show{animation:none}}
 /* muro de trabajo */
 .wall{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(170px,20vw,260px);grid-auto-flow:dense;gap:16px}
 .tile{position:relative;padding:0;border:2px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--navy);cursor:pointer;box-shadow:5px 6px 0 var(--ink);transition:transform .25s}
@@ -385,6 +391,7 @@ html,body{overflow-x:clip}
 .services .card .ic{width:68px;height:68px;flex:none}
 .services .card h3{margin:0 0 8px;font-size:clamp(1.45rem,2.2vw,2rem)}
 @media(max-width:620px){.services .card{gap:16px;padding:22px 20px}.services .card .ic{width:46px;height:46px}}
+.hero h1 .kw{display:table;margin-bottom:22px;font-family:'DM Sans',sans-serif;font-size:.78rem;font-weight:700;line-height:1.4;letter-spacing:.12em}
 @media(max-width:900px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero .wrap>*{min-width:0}}
 </style>
 </head>
@@ -410,13 +417,13 @@ html,body{overflow-x:clip}
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <p class="tag" style="margin-bottom:22px">Agencia de contenido · Bogotá</p>
       <h1>
+        <span class="tag kw">Agencia de contenido y video · Bogotá</span>
         <span class="ln"><span>Contenido</span></span>
         <span class="ln"><span>hecho con <span class="hl"><span class="rot">amor</span></span></span></span>
         <span class="ln"><span>y con método.</span></span>
       </h1>
-      <p class="lead">Somos el equipo aliado de marcas, restaurantes y consultorías: estrategia, producción audiovisual y diseño para que tu marca crezca en serio, y se vea increíble haciéndolo.</p>
+      <p class="lead">Somos el equipo aliado de marcas, restaurantes y consultorías: estrategia, video, producción audiovisual y diseño para que tu marca crezca en serio, y se vea increíble haciéndolo.</p>
       <div class="btns">
         <a class="btn solid" href="#contacto" data-big>Empezar un proyecto <span>→</span></a>
         <a class="btn ghost" href="#trabajo" data-big>Ver trabajo</a>
@@ -568,7 +575,7 @@ html,body{overflow-x:clip}
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/573052405576?text=Hola%20Sasae%27s%2C%20quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 8.5c0 4 2.500 6.500 6.500 6.500l1-1.500-2.300-1.100-.900 1c-1.300-.500-2.200-1.400-2.700-2.700l1-.900L10.500 7.500z"/></svg><span>WhatsApp</span></a>
+<a class="wa-float" href="https://wa.me/573052405576?text=Hola%20Sasae%27s%2C%20tengo%20un%20negocio%20de%20___%20y%20necesito%20___" target="_blank" rel="noopener" aria-label="Cotiza tu proyecto por WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 8.5c0 4 2.500 6.500 6.500 6.500l1-1.500-2.300-1.100-.900 1c-1.300-.500-2.200-1.400-2.700-2.700l1-.900L10.500 7.500z"/></svg><span>Cotiza tu proyecto</span><em aria-hidden="true">¿Te cotizamos?</em></a>
 <script>
 (function(){
   var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -618,6 +625,14 @@ html,body{overflow-x:clip}
   // paso activo en "Cómo trabajamos"
   var sio = new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('on', e.isIntersecting); }); }, {rootMargin:'-42% 0px -42% 0px'});
   document.querySelectorAll('.process .step, .services .card').forEach(function(el){ el.classList.remove('rv'); sio.observe(el); });
+
+  // botón de cotización: aparece al bajar
+  var waf = document.querySelector('.wa-float'), saludo = false;
+  function verWa(){
+    var ver = scrollY > innerHeight * .6; waf.classList.toggle('show', ver);
+    if(ver && !saludo){ saludo = true; setTimeout(function(){ waf.classList.add('hola'); }, 900); setTimeout(function(){ waf.classList.remove('hola'); }, 6000); }
+  }
+  addEventListener('scroll', verWa, {passive:true}); verWa();
 
   // cursor y parallax del collage
   var dot = document.getElementById('dot');
